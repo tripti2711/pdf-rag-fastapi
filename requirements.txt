@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+langchain
+langchain-community
+transformers
+torch
+faiss-cpu
+pymupdf
+python-dotenv
+pydantic
